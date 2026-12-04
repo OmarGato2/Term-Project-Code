@@ -12,6 +12,7 @@ export const Route = createFileRoute("/_public/login")({
       throw redirect({ to: "/dashboard" });
     }
   },
+  loader: () => {},
   component: LoginPage,
 });
 
